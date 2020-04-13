@@ -53,11 +53,11 @@ Credenciales Incorrectas
 
 Este error sucede cuando el repartidor introduce un correo o una contraseña incorrecta. La aplicación se lo hace saber mostrando un mensaje indicando el error en la parte inferior de la pantalla.
 
-## Login:Seleccionar ingresar por numero de telefono 
+## Inicio de sesión, Seleccionar ingresar por numero de telefono 
 
 ![pantallacambioportelefono](https://res.cloudinary.com/prixz/image/upload/v1586819044/Manuales/Driver/por_numero_de_telefono.png)
 
-## Login:Seleccionar ingresar por correo electrónico
+## Inicio de sesión, seleccionar ingresar por correo electrónico
 
 ![pantallacambioporcorreo](https://res.cloudinary.com/prixz/image/upload/v1586819044/Manuales/Driver/por_correo.png)
 
