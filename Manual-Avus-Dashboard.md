@@ -12,6 +12,7 @@
 * [Descripción](#Descripción)
 * [Asignación de usuario y contraseña](#Asignación-de-usuario-y-contraseña)
 * [Login](#login)
+* [Recuperar contraseña](#recuperar-contraseña)
 * [Pantalla Tracking](#pantalla-tracking)
 * [Crear Horario](#crear-horario)
 * [Clientes](#clientes)
@@ -83,6 +84,17 @@ Solicitar al Administrador del área correspondiente, genere usuario y contrase�
 Ingresar al navegador de su preferencia, con el link  https://avus.prixz.mx/login#, posteriormente indicar usuario y contraseña asignados con anterioridad, este debe estar previamente registrado por un Administrador.
 
 ![pantalladeinicio](https://res.cloudinary.com/prixz/image/upload/v1585262448/Manuales/Dashboard/image13.png)
+
+## Recuperar contraseña
+
+Podras visualizar, olvide mi contraseña, para poder hacer el cambio de ella por si alguna razon no tienes el acceso con tu usuario.
+
+![pantallaolvidemicontraseña](https://res.cloudinary.com/prixz/image/upload/v1586814807/Manuales/Dashboard/recuperar_contrase%C3%B1a.png)
+![pantalladeintroducecorreo](https://res.cloudinary.com/prixz/image/upload/v1586815646/Manuales/Dashboard/Introducir_correo.png)
+![confirmaciondeenvio](https://res.cloudinary.com/prixz/image/upload/v1586815355/Manuales/Dashboard/confirmacion_de_envio_a_correo.png)
+![confirmacionencorreo](https://res.cloudinary.com/prixz/image/upload/v1586815584/Manuales/Dashboard/confirmacion_en_correo.png)
+![cambiodecontraseña](https://res.cloudinary.com/prixz/image/upload/v1586815355/Manuales/Dashboard/cambio_de_contrase%C3%B1a.png)
+
 
 ## Pantalla Inicial de Bienvenida 
 
