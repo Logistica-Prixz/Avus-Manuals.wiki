@@ -87,7 +87,7 @@ Ingresar al navegador de su preferencia, con el link  https://avus.prixz.mx/logi
 
 ## Recuperar contraseña
 
-Podras visualizar, olvide mi contraseña, para poder hacer el cambio de ella por si alguna razon no tienes el acceso con tu usuario.
+Podrás visualizar, olvidé mi contraseña,para modificarla o recuperarla.
 
 ![pantallaolvidemicontraseña](https://res.cloudinary.com/prixz/image/upload/v1586814807/Manuales/Dashboard/recuperar_contrase%C3%B1a.png)
 ![pantalladeintroducecorreo](https://res.cloudinary.com/prixz/image/upload/v1586815646/Manuales/Dashboard/Introducir_correo.png)
