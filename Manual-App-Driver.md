@@ -43,6 +43,13 @@ Inicio de sesión
 
 La primer pantalla que el repartidor visualiza es la de inicio de sesión en la cual tiene que introducir sus credenciales (correo y contraseña) para poder acceder al resto de la aplicación. Estas credenciales son generadas por el administrador.
 
+## Inicio de sesión, Seleccionar ingresar por numero de telefono 
+
+![pantallacambioportelefono](https://res.cloudinary.com/prixz/image/upload/v1586819044/Manuales/Driver/por_numero_de_telefono.png)
+
+## Inicio de sesión, seleccionar ingresar por correo electrónico
+
+![pantallacambioporcorreo](https://res.cloudinary.com/prixz/image/upload/v1586819044/Manuales/Driver/por_correo.png)
 
 ### Posibles errores en inicio de sesión.
 Credenciales Incorrectas
@@ -52,15 +59,6 @@ Credenciales Incorrectas
 ![credencialesincorrectas2](https://res.cloudinary.com/prixz/image/upload/v1586820518/Manuales/Driver/error_contrase%C3%B1a_invalida.png)
 
 Este error sucede cuando el repartidor introduce un correo o una contraseña incorrecta. La aplicación se lo hace saber mostrando un mensaje indicando el error en la parte inferior de la pantalla.
-
-## Inicio de sesión, Seleccionar ingresar por numero de telefono 
-
-![pantallacambioportelefono](https://res.cloudinary.com/prixz/image/upload/v1586819044/Manuales/Driver/por_numero_de_telefono.png)
-
-## Inicio de sesión, seleccionar ingresar por correo electrónico
-
-![pantallacambioporcorreo](https://res.cloudinary.com/prixz/image/upload/v1586819044/Manuales/Driver/por_correo.png)
-
 
 ### Error en el servidor de Avus o en la conexión
 
