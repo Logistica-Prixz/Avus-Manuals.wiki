@@ -14,6 +14,8 @@
   * [Descripción:](#descripción)
   * [Inicio de sesión](#Inicio-de-sesión)
   * [Posibles errores en inicio de sesión.](#posibles-errores-en-inicio-de-sesión)
+  * [Recuperación de contraseña](#recuperacion-de-contraseña)  
+  * [Posibles errores de cambio de contraseña](#posibles-errores)
   * [Error en el servidor de Avus o en la conexión](#error-en-el-servidor-de-avus-o-en-la-conexión)
   * [Inicio.](#inicio)
   * [Posibles errores en pedidos.](#posibles-errores-en-pedidos)
@@ -37,7 +39,7 @@ A continuación se muestra una descripción general de cada una de las pantallas
 
 Inicio de sesión
 
-![iniciodesesion](https://res.cloudinary.com/prixz/image/upload/v1585262656/Manuales/Driver/image25.png)
+![iniciodesesion](https://res.cloudinary.com/prixz/image/upload/v1586819043/Manuales/Driver/Pantalla_login_olvide_contrase%C3%B1a.png)
 
 La primer pantalla que el repartidor visualiza es la de inicio de sesión en la cual tiene que introducir sus credenciales (correo y contraseña) para poder acceder al resto de la aplicación. Estas credenciales son generadas por el administrador.
 
@@ -45,17 +47,66 @@ La primer pantalla que el repartidor visualiza es la de inicio de sesión en la 
 ### Posibles errores en inicio de sesión.
 Credenciales Incorrectas
 
-![credencialesincorrectas](https://res.cloudinary.com/prixz/image/upload/v1585262653/Manuales/Driver/image16.png)
+![credencialesincorrectas](https://res.cloudinary.com/prixz/image/upload/v1586820518/Manuales/Driver/error_contrase%C3%B1a_invalida.png)
+
+![credencialesincorrectas2](https://res.cloudinary.com/prixz/image/upload/v1586820518/Manuales/Driver/error_contrase%C3%B1a_invalida.png)
 
 Este error sucede cuando el repartidor introduce un correo o una contraseña incorrecta. La aplicación se lo hace saber mostrando un mensaje indicando el error en la parte inferior de la pantalla.
 
+Seleccionar ingresar por numero de telefono 
+
+![pantallacambioportelefono](https://res.cloudinary.com/prixz/image/upload/v1586819044/Manuales/Driver/por_numero_de_telefono.png)
+
+Seleccionar ingresar por correo electrónico
+
+![pantallacambioporcorreo](https://res.cloudinary.com/prixz/image/upload/v1586819044/Manuales/Driver/por_correo.png)
+
+
 ### Error en el servidor de Avus o en la conexión
 
-![errorenservidor](https://res.cloudinary.com/prixz/image/upload/v1585262649/Manuales/Driver/image4.png)
+![errorenservidor](https://res.cloudinary.com/prixz/image/upload/v1586821028/Manuales/Driver/error_en_red.png)
 
 Este error sucede cuando el servidor de Avus está inactivo y por lo tanto la aplicación no puede funcionar correctamente.
 
 Otro motivo por el cual este error puede ocurrir es porque el repartidor no tiene conexión a internet.
+
+### Recuperación de contraseña
+
+Pantalla principal, cuenta con la recuperación de contraseña,al presionar olvide mi contraseña, te dara la opcion para recupererla mediante tu número de teléfono o el correo con el que estes registrado,te llegara un link de confirmacion por la via en la que consideres hacer el cambio, para realizar la modificacion de contreseña.
+
+![pantallaprincipalolvidemicontraseña](https://res.cloudinary.com/prixz/image/upload/v1586819043/Manuales/Driver/Pantalla_login_olvide_contrase%C3%B1a.png)
+
+
+Recuperar contraseña por numero telefonico
+
+![pantallacambioportelefono](https://res.cloudinary.com/prixz/image/upload/v1586819044/Manuales/Driver/por_numero_de_telefono.png)
+
+
+Recuperar contraseña por correo electronico
+
+![pantallaconfirmacionporcorreo](https://res.cloudinary.com/prixz/image/upload/v1586819042/Manuales/Driver/confirmacion_por_correo.png)
+
+Link que llega por mensaje de texto 
+
+![pantallalinkmensajedetexto](https://res.cloudinary.com/prixz/image/upload/v1586819043/Manuales/Driver/link_por_msj.png)
+
+Abrir link en App Driver, para cambiar contraseña
+
+![pantallaabrirporappdrive](https://res.cloudinary.com/prixz/image/upload/v1586819042/Manuales/Driver/abrir_por_appdrive.png)
+
+Restaurar contraseña
+
+![pantallarestaurarcontraseña](https://res.cloudinary.com/prixz/image/upload/v1586819044/Manuales/Driver/restaurar_contrase%C3%B1a.png)
+
+## Posibles errores 
+
+Codigo invalido o ya expiro
+
+![pantallaerrorporcorreo](https://res.cloudinary.com/prixz/image/upload/v1586819042/Manuales/Driver/error_al_cambiar_contrase%C3%B1a.png)
+
+Credenciales incorrectas 
+
+![pantallaerroralcambiarcontraseñaolinkvencido](https://res.cloudinary.com/prixz/image/upload/v1586819042/Manuales/Driver/error_por_correo.png)
 
 ### Inicio.
 Una vez que el repartidor ingresa las credenciales correctas la primer pantalla que verá es la de inicio. 
@@ -203,3 +254,8 @@ Conjunto de recursos tecnológicos y humanos, para prestar servicios con la posi
 Jira es una herramienta en línea para la administración de tareas de un proyecto, el seguimiento de errores e incidencias y para la gestión operativa de proyectos. 
 
 ![piedepagina](https://res.cloudinary.com/prixz/image/upload/v1585262452/Manuales/Dashboard/image37.png)
+
+
+
+
+
