@@ -12,7 +12,7 @@
 =================
 * [Manual Prixz Driver.](#manual-prixz-driver)
   * [Descripción:](#descripción)
-  * [Inicio de sesión](#Inicio-de-sesión)
+  * [Inicio de sesión por Correo Electrónico o Número de Teléfono](#Inicio-de-sesión)
   * [Posibles errores en inicio de sesión.](#posibles-errores-en-inicio-de-sesión)
   * [Recuperación de contraseña](#recuperacion-de-contraseña)  
   * [Posibles errores de cambio de contraseña](#posibles-errores)
