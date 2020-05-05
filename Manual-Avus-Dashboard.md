@@ -1,5 +1,5 @@
 ![prixz](https://res.cloudinary.com/prixz/image/upload/v1585262448/Manuales/Dashboard/image11.png)
-10/Marzo/2020
+05/Mayo/2020
 ![encabezado](https://res.cloudinary.com/prixz/image/upload/v1585262452/Manuales/Dashboard/image37.png)
 
 # Manual 
@@ -109,7 +109,7 @@ En esta pantalla se  visualizarán todos los servicios activos que se tienen en 
 ![pantallatracking](https://res.cloudinary.com/prixz/image/upload/v1585262450/Manuales/Dashboard/image25.png)
 
 ## Filtros
-En el la parte superior de servicios activos, se muestran los filtros a utilizar para poder identificar con mayor rapidez algún servicio, repartidor, sucursal o cliente. 
+En el la parte superior de servicios activos, se muestran los filtros a utilizar para poder identificar con mayor rapidez algún servicio, repartidor, sucursal o cliente. Debido a que el módulo de servicios activos es muy extenso, existe un filtro especial para que los usuarios puedan ver/ocultar las columnas de esta tabla.
 
 ![filtros](https://res.cloudinary.com/prixz/image/upload/v1585262450/Manuales/Dashboard/image23.png)
 
@@ -119,9 +119,12 @@ En este número, podrás desplazar una pantalla completa del detalle de cada uno
 ![detalleID](https://res.cloudinary.com/prixz/image/upload/v1585262453/Manuales/Dashboard/image36.png)
 
 
+### Pedidos con error
+En esta pantalla se pueden ver los pedidos más recientes que cuentan con algún error. Debido a que el error puede ser causado por varias razones, hay una columna donde se puede ver el contenido del archivo para rastrear la razón del error.
+
 ## Registro de Asistencia Diaria
 ### Gestión de Horarios
-Se visualiza el registro de horarios que se tiene por cada uno de los servicios  y boton para descarga de la información que se encuentra en el historial. 
+Se visualiza el registro de horarios que se tiene por cada uno de los servicios  y botón para descarga de la información que se encuentra en el historial. 
 
 ![gestiondehorarios](https://res.cloudinary.com/prixz/image/upload/v1585262447/Manuales/Dashboard/image5.png)
 
@@ -200,6 +203,7 @@ Historial de sucursales registradas en el sistema,información para editar si se
 ![sucursales](https://res.cloudinary.com/prixz/image/upload/v1585262448/Manuales/Dashboard/image7.png)
 
 Actualización de información de la sucursal.
+Al actualizar la sucursal, es posible cambiar algunos datos generales como el nombre, plaza o ID's externos. También existen campos para ajustar el horario de atención a clientes o los servicios que presta la sucursal. Finalmente, se puede cambiar la dirección de la sucursal y, en caso de ser necesario, cambiar de manera manual las coordenadas que proporciona el gps debido a la inexactitud con la que este llega a operar.
 
 ![infosucursal](https://res.cloudinary.com/prixz/image/upload/v1585262449/Manuales/Dashboard/image9.png)
 
