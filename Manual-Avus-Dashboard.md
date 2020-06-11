@@ -37,6 +37,7 @@
   * [Servicios Activos](#servicios-activos)
 * [Filtros](#filtros)
 * [ID](#id)
+* [Horarios](#Horarios)
 * [Registro de Asistencia Diaria](#registro-de-asistencia-diaria)
   * [Gestión de Horarios](#gestión-de-horarios)
 * [Filtros](#filtros-1)
@@ -121,6 +122,49 @@ En este número, podrás desplazar una pantalla completa del detalle de cada uno
 
 ### Pedidos con error
 En esta pantalla se pueden ver los pedidos más recientes que cuentan con algún error. Debido a que el error puede ser causado por varias razones, hay una columna donde se puede ver el contenido del archivo para rastrear la razón del error.
+
+## Horarios
+Cada repartidor tiene un horario asignado, En el horario se definen los días que trabaja, la hora de entrada, la hora de salida y el tipo de horario (cubre o dedicado). También, se define las sucursales a las que estará asignado y su sucursal base.
+![Horarios](https://res.cloudinary.com/prixz/image/upload/v1591902198/Manuales/Dashboard/gestion-horarios.png)
+
+**Sucursal base.**
+Sirve para indicar el supervisor del repartidor. Por ejemplo, si al repartidor se le asigna como base la sucursal Camino Al Ajusco, la cual pertenece a la plaza de Benavides Centro, los supervisores asignados en esa plaza serán los supervisores del repartidor.
+
+A si mismo, el repartidor también puede ser asignado y recibir pedidos de esta sucursal.
+
+**Sucursales**
+Son las sucursales de las cuales el repartidor puede ser asignado y recibir pedidos.
+
+**Hora de entrada**
+Especifica la hora de entrada del repartidor. La hora se toma en base a la zona horaria de Ciudad de México.
+
+**Hora de salida**
+Especifica la hora de salida del repartidor. La hora se toma en base a la zona horaria de Ciudad de México.
+Para especificar que el repartidor descansa, es necesario dejar la hora de entrada y salida como vacías. 
+
+**Tipo de horario**
+Define si el repartidor estará dedicado a una sucursal o como cubre. Este campo es meramente informativo por ahora y no tiene efecto alguno en el sistema.
+
+### Visualizar horarios
+
+Para visualizar toda la lista de horarios es necesario dirigirse a [Gestión de Horarios](https://avus.prixz.mx/schedules). Desde esta vista puedes filtrar por repartidor o por sucursales.
+
+![Gestión de Horarios](https://res.cloudinary.com/prixz/image/upload/v1591902198/Manuales/Dashboard/gestion-horarios.png)
+
+Anteriormente, desde aquí se podía eliminar horarios, pero por cambios hechos en la manera en que se gestionan los horarios, ya no es posible eliminar horarios. 
+
+Si se desea modificar un horario, desde esta vista se puede presionar editar y será redirigido al formulario de repartidores, donde ahora se encuentra la información de horarios. También se puede llegar a este formulario desde la [lista de repartidores](https://avus.prixz.mx/couriers), al presionar editar a un repartidor.
+
+![Formulario de horarios](https://res.cloudinary.com/prixz/image/upload/v1591902198/Manuales/Dashboard/horarios.png)
+
+### Asignación
+
+Una vez que el repartidor se encuentra en el horario y sucursal correcta, este ya puede ser tomado en cuenta para ser asignado a los pedidos.
+
+![Modal Asignación](https://res.cloudinary.com/prixz/image/upload/v1591902196/Manuales/Dashboard/modal-asignacion-2.png)
+
+Por el contrario, si no hay repartidores asignados a la sucursal o estos no se encuentran en horario, se mostrará un mensaje señalando esto.
+![Modal Asignación](https://res.cloudinary.com/prixz/image/upload/v1591902196/Manuales/Dashboard/modal-asignacion.png)
 
 ## Registro de Asistencia Diaria
 ### Gestión de Horarios
