@@ -62,6 +62,7 @@
 * [Usuarios](#usuarios-1)
 * [Usuarios Inactivos](#usuarios-inactivos-1)
 * [Help Center](#help-center-1)
+* [Asistencia Diaria](https://github.com/Logistica-Prixz/Avus-Manuals/wiki/Asistencia-Diaria)
 * [Glosario](#glosario-1)
 
 
