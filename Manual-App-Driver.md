@@ -25,7 +25,7 @@
   * [Listado de multipedidos](#listado-de-multipedidos)
   * [Perfil](#perfil)
   * [Sin conexión](#sin-conexión)
-  * [Registro de Asistencia](https://github.com/Logistica-Prixz/Avus-Manuals/wiki/Registro-de-Asistencia)
+  * [Asistencia Diaria](https://github.com/Logistica-Prixz/Avus-Manuals/wiki/Asistencia-Diaria-%5BApp%5D)
   * [Glosario](#glosario)
 
 ## Manual Prixz Driver.
