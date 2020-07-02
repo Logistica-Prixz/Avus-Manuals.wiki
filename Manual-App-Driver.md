@@ -235,7 +235,7 @@ Esta pantalla únicamente se muestra cuando la aplicación detecta que el repart
 
 
 ## Registro de Asistencia
-El registro de asistencia tiene la tarea de registrar las horas de entrada y salida de los repartidores en base a los horarios establecidos. El repartidor tiene que seleccionar la sucursal en la que desea hacer check-in, y debe estar físicamente en esta, y es posible validar esto gracias a que cuando se realiza check-in y check-out se almacena la ubicación actual del dispositivo.
+El registro de asistencia tiene la tarea de registrar las horas de entrada y salida de los repartidores en base a los horarios establecidos. El repartidor tiene que seleccionar la sucursal en la que desea hacer check-in, y es importante que esté físicamente en esta.
 Una vez que el repartidor selecciona la sucursal, puede hacer check-in. 
 ![Check-in](https://res.cloudinary.com/prixz/image/upload/v1593649073/Manuales/Driver/check-in/check.png)
 
