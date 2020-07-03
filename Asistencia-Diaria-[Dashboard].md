@@ -5,6 +5,7 @@ El registro de asistencia tiene la tarea de registrar las horas de entrada y sal
 ## Visualización
 ![Daily schedules](https://res.cloudinary.com/prixz/image/upload/v1593720067/Manuales/Driver/check-in/Daily_Schedules.png)
 [Imagen completa](https://res.cloudinary.com/prixz/image/upload/v1593720067/Manuales/Driver/check-in/Daily_Schedules.png)
+
 Esta página se encarga de mostrar los repartidores que tienen asignado un horario para el día actual. Muestra su hora de entrada y salida, así como la hora que realizaron check-in, check-out, el tiempo de retraso y tiempo activos. Otro aspecto importante que se muestra en la tabla es la zona horaria, esta se obtiene mediante el estado de la dirección de la sucursal base que tiene asignado el repartidor. 
 
 ### Zonas horarias
@@ -33,6 +34,20 @@ La zona horaria toma relevancia cuando el monitorista y el repartidor se encuent
 * El repartidor tiene un horario de 13:15 - 20:00 hrs.
 
 En este caso parecería, para el monitorista, que el repartidor tiene un retardo, pues su hora de entrada son las 13:05 y la hora actual son las 14:00 hrs, pero en realidad el repartidor no tiene retardo aun porque en su hora actual son las 13:00
+
+## Asignación
+Otro cambio visual que se realizó fue en el menú de asignación. El cambio tiene la finalidad de mostrar los status de los repartidores.
+
+**Status**
+
+El repartidor se puede encontrar en tres status:
+* El repartidor no ha realizado check-in.
+* El repartidor ya realizó check-in.
+* El repartidor ya realizó check-out, es decir, ya terminó su jornada
+
+Los distintos status se representan con un ícono y un color específico como se muestra en la siguiente imagen. 
+
+![Asignación](https://res.cloudinary.com/prixz/image/upload/v1593789628/Manuales/Driver/check-in/assignation.png)
 
 ## Errores en la aplicación
 
