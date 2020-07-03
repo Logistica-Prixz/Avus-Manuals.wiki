@@ -249,8 +249,9 @@ Historial de sucursales registradas en el sistema,información para editar si se
 
 Actualización de información de la sucursal.
 Al actualizar la sucursal, es posible cambiar algunos datos generales como el nombre, plaza o ID's externos. También existen campos para ajustar el horario de atención a clientes o los servicios que presta la sucursal. Finalmente, se puede cambiar la dirección de la sucursal y, en caso de ser necesario, cambiar de manera manual las coordenadas que proporciona el gps debido a la inexactitud con la que este llega a operar.
+Para los clientes YZA y Benavides es importante capturar los ID's externos de la sucursal para que el sistema funcione apropiadamente. En caso de que la sucursal cuente con 2 o más ID's externos, entonces se deben separar mediante una coma. 
 
-![infosucursal](https://res.cloudinary.com/prixz/image/upload/v1585262449/Manuales/Dashboard/image9.png)
+![infosucursal](https://res.cloudinary.com/prixz/image/upload/v1593795859/banners/detalle_sucursal.png)
 
 Descarga de reporte 
 
