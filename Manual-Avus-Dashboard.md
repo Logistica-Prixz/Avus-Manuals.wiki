@@ -137,10 +137,10 @@ A si mismo, el repartidor también puede ser asignado y recibir pedidos de esta 
 Son las sucursales de las cuales el repartidor puede ser asignado y recibir pedidos.
 
 **Hora de entrada**
-Especifica la hora de entrada del repartidor. La hora se toma en base a la zona horaria de Ciudad de México.
+Especifica la hora de entrada del repartidor. La hora se toma en base a la zona horaria local del estado de la sucursal
 
 **Hora de salida**
-Especifica la hora de salida del repartidor. La hora se toma en base a la zona horaria de Ciudad de México.
+Especifica la hora de salida del repartidor. La hora se toma en base a la zona horaria local del estado de la sucursal
 Para especificar que el repartidor descansa, es necesario dejar la hora de entrada y salida como vacías. 
 
 **Tipo de horario**
